@@ -1,0 +1,98 @@
+[
+  {
+    "tool": "pandas",
+    "months": 1,
+    "query_time_s": 0.81,
+    "trips": 3414200,
+    "total_time_s": 1.43,
+    "peak_memory_gb": 0.75
+  },
+  {
+    "tool": "polars",
+    "months": 1,
+    "query_time_s": 0.55,
+    "trips": 3414200,
+    "total_time_s": 0.9,
+    "peak_memory_gb": 0.37
+  },
+  {
+    "tool": "duckdb",
+    "months": 1,
+    "query_time_s": 0.54,
+    "trips": 3414200,
+    "total_time_s": 0.79,
+    "peak_memory_gb": 0.22
+  },
+  {
+    "tool": "spark",
+    "months": 1,
+    "query_time_s": 7.89,
+    "trips": 3414200,
+    "total_time_s": 13.96,
+    "peak_memory_gb": 1.03
+  },
+  {
+    "tool": "pandas",
+    "months": 3,
+    "query_time_s": 2.36,
+    "trips": 10458696,
+    "total_time_s": 2.94,
+    "peak_memory_gb": 1.74
+  },
+  {
+    "tool": "polars",
+    "months": 3,
+    "query_time_s": 0.81,
+    "trips": 10458696,
+    "total_time_s": 1.17,
+    "peak_memory_gb": 0.74
+  },
+  {
+    "tool": "duckdb",
+    "months": 3,
+    "query_time_s": 0.77,
+    "trips": 10458696,
+    "total_time_s": 1.01,
+    "peak_memory_gb": 0.28
+  },
+  {
+    "tool": "spark",
+    "months": 3,
+    "query_time_s": 8.47,
+    "trips": 10458696,
+    "total_time_s": 15.33,
+    "peak_memory_gb": 1.14
+  },
+  {
+    "tool": "pandas",
+    "months": 12,
+    "query_time_s": 8.98,
+    "trips": 40908712,
+    "total_time_s": 9.57,
+    "peak_memory_gb": 5.9
+  },
+  {
+    "tool": "polars",
+    "months": 12,
+    "query_time_s": 1.98,
+    "trips": 40908712,
+    "total_time_s": 2.29,
+    "peak_memory_gb": 1.6
+  },
+  {
+    "tool": "duckdb",
+    "months": 12,
+    "query_time_s": 1.6,
+    "trips": 40908712,
+    "total_time_s": 1.79,
+    "peak_memory_gb": 0.38
+  },
+  {
+    "tool": "spark",
+    "months": 12,
+    "query_time_s": 12.15,
+    "trips": 40908712,
+    "total_time_s": 19.11,
+    "peak_memory_gb": 1.59
+  }
+]
